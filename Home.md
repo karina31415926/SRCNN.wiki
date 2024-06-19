@@ -1,11 +1,5 @@
 # Super-Resolution CNN Project
 
-## Team Members
-- Dhia El Hak Ben Aicha
-- Karina Pikul
-- Linus Reul
-- Niclas Gregor
-
 ## Abstract
 This project outlines our super-resolution project, detailing its significance, approach, and potential impact.
 
